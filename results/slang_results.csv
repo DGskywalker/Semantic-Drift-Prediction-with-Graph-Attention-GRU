@@ -1,0 +1,5 @@
+word,model_mse,no_change_mse,no_change_ln_mse,direction_cosine
+cap,0.011,0.0126,0.025,0.578
+mid,0.0221,0.0234,0.0393,0.742
+ohio,0.0013,0.0038,0.0127,0.853
+rizz,0.0184,0.007,0.0263,0.67

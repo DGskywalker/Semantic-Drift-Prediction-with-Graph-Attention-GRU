@@ -1,0 +1,5 @@
+word,model_mse,no_change_mse,no_change_ln_mse,direction_cosine
+freedom,0.0067,0.0483,0.0683,0.885
+tax,0.0058,0.0221,0.043,0.872
+government,0.006,0.0146,0.0325,0.745
+economy,0.0079,0.0295,0.0434,0.839

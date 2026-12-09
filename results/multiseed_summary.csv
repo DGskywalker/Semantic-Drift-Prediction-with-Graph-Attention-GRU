@@ -1,0 +1,9 @@
+dataset,word,model_mse_mean,model_mse_std,no_change_mse,rel_error_mean,direction_cos_mean,direction_cos_std,beat_rate
+political,economy,0.0107,0.0016,0.0295,0.3645,0.7994,0.0206,1.0
+political,freedom,0.0058,0.0021,0.0483,0.1207,0.9267,0.0432,1.0
+political,government,0.0044,0.0018,0.0146,0.3019,0.8497,0.0725,1.0
+political,tax,0.0063,0.0009,0.0221,0.2848,0.8694,0.0111,1.0
+slang,cap,0.0062,0.0003,0.0126,0.4921,0.7539,0.0635,1.0
+slang,mid,0.0276,0.0126,0.0234,1.181,0.7136,0.1215,0.4
+slang,ohio,0.0226,0.0114,0.0038,5.8614,0.6674,0.0419,0.0
+slang,rizz,0.0076,0.0034,0.007,1.0891,0.7392,0.0905,0.6

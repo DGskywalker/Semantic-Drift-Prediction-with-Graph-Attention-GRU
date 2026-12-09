@@ -1,0 +1,10 @@
+torch
+torch_geometric
+transformers
+datasets
+scikit-learn
+scipy
+pandas
+numpy
+matplotlib
+jupyter
